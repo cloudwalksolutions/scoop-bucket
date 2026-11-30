@@ -1,21 +1,22 @@
 {
-    "version": "0.0.13",
+    "version": "0.0.14",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/cloudwalksolutions/shannon-cli/releases/download/v0.0.13/shannon-cli_0.0.13_windows_amd64.zip",
+            "url": "https://github.com/cloudwalksolutions/shannon-cli/releases/download/v0.0.14/shannon-cli_0.0.14_windows_amd64.zip",
             "bin": [
                 "shannon.exe"
             ],
-            "hash": "7d81cc512a390e20cf7a7c3bdc9ff976d35ae7e5ee9cb168216131feae8fe47b"
+            "hash": "0b05ce19070c1876b9a0db7b4105a2875a43797d75fb342cd8027bd6e1507c5c"
         },
         "arm64": {
-            "url": "https://github.com/cloudwalksolutions/shannon-cli/releases/download/v0.0.13/shannon-cli_0.0.13_windows_arm64.zip",
+            "url": "https://github.com/cloudwalksolutions/shannon-cli/releases/download/v0.0.14/shannon-cli_0.0.14_windows_arm64.zip",
             "bin": [
                 "shannon.exe"
             ],
-            "hash": "68533f9d6626771f6df46fae9981a0c3cfec94c8822c03591b9843c130a80788"
+            "hash": "c871fa3cdb206b98479f5f0c72a1259cde6e6e19c9e1dd068023d62feca56c9a"
         }
     },
     "homepage": "https://github.com/cloudwalksolutions/shannon-cli",
+    "license": "Apache-2.0",
     "description": "Shannon for developers, from the command line"
 }
