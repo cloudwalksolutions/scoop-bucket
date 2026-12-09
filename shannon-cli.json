@@ -1,19 +1,19 @@
 {
-    "version": "0.0.97",
+    "version": "0.0.98",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/cloudwalksolutions/shannon-cli/releases/download/v0.0.97/shannon-cli_0.0.97_windows_amd64.zip",
+            "url": "https://github.com/cloudwalksolutions/shannon-cli/releases/download/v0.0.98/shannon-cli_0.0.98_windows_amd64.zip",
             "bin": [
                 "shannon.exe"
             ],
-            "hash": "7bcced757dee3d8a7df7468ed3863d6ba99df82ff087c488059777624c82df84"
+            "hash": "685a33e9498d2e0e7f07141d5c764249706951ed1b5aff9bf5b3d00a5bd443d5"
         },
         "arm64": {
-            "url": "https://github.com/cloudwalksolutions/shannon-cli/releases/download/v0.0.97/shannon-cli_0.0.97_windows_arm64.zip",
+            "url": "https://github.com/cloudwalksolutions/shannon-cli/releases/download/v0.0.98/shannon-cli_0.0.98_windows_arm64.zip",
             "bin": [
                 "shannon.exe"
             ],
-            "hash": "b1251aad698e9c19cfd18919b7681867b144e8d020b73c0810df6a731f734355"
+            "hash": "fff084181d991dfd024a2c6fd365a2590af56fc44a91a84a466570e45b9fef28"
         }
     },
     "homepage": "https://github.com/cloudwalksolutions/shannon-cli",
